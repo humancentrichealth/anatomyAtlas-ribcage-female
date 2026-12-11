@@ -1,0 +1,69 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  hch: "https://humancentrichealth.org/ontology/anatomy#"
+  uberon: "http://purl.obolibrary.org/obo/UBERON_"
+  doid: "http://purl.obolibrary.org/obo/DOID_"
+  mondo: "http://purl.obolibrary.org/obo/MONDO_"
+  hp: "http://purl.obolibrary.org/obo/HP_"
+  dct: "http://purl.org/dc/terms/"
+"@id": "urn:humancentrichealth:anatomy:46xx:ribcage-female"
+"@type":
+  - "HypermediaAssetManifest"
+  - "AnatomicalEmbodiment"
+  - "hch:HomoSapiens46XXEmbodiment"
+schema_version: "yaml-ld-q42/v2"
+repository: "https://github.com/humancentrichealth/anatomyAtlas-ribcage-female"
+name: "anatomyAtlas-ribcage-female"
+slug: "ribcage-female"
+title: "Homo Sapiens 46,XX Thoracic Cage (Steeper Rib Inclination) & Gentler S-Curve Clavicles"
+did: "did:q42:anatomy:ribcage-female"
+domain: "anatomy"
+karyotype_foundation: "46,XX"
+normative_requirements: "INV-01,REQ-SKEL-08,REQ-SKEL-12"
+system_group: "organs"
+epistemic_zone: "empirical"
+clinical_release_gate: "held-pending-qualified-review"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "exhibit"
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+modalities:
+  semantics_q42: "ontology/element.q42"
+  normative_46xx_spec_q42: "ontology/46xx-human-anatomy-spec.q42"
+  vibescript_source: "source/ribcage-female_full_hmc.vibe"
+  holographic_10d: "dist/ribcage-female-hero-v2-emf.10d"
+  spectral_emf: "dist/ribcage-female-v4.emf"
+  volumetric_m64: "dist/ribcage-female.m64"
+  acoustic_qac: null
+multiscale_strata:
+  L0_Continuum: "sdfb_narrow_band_and_m64_physiological_field"
+  L1_RigidArticulated: "skl2_independent_46xx_osteokinematic_rig"
+  L2_SoftBodyFluid: "xpbd_viscoelastic_compliance_and_hormone_modulated_laxity"
+  L3_MolecularChemical: "chebi_metabolite_and_extracellular_matrix_composition"
+  L4_CellularBiological: "cl_46xx_epigenetic_mosaicism_and_histological_laminae"
+  L5_EcologicalGeomorphic: "sanctuary_environmental_and_life_stage_cohort_context"
+  L6_QuantumPhysics: "L6QuantumPhysics_emf_biophotonic_and_spin_relaxation_basis"
+emf_surface_binding:
+  container_magic: "Q42EMF64"
+  container_version: 4
+  mat4_companion_sidecar: "dist/ribcage-female.memf"
+  emf_blake3_256: "0a04d00256aad2cd7f92057b9781495432c9fd55b17611b4c135f46c2d4cacb2"
+  epistemic_class: "BIOPHYSICAL_PROSPECT"
+  band_validity_mask: "0x001F"
+  rgba_surface_reading_stripped: true
+pathology_dyad_cue_binding:
+  cues_q42: "ontology/pathology-cues.q42"
+  hooks_n3: "conditions/pathology-hooks.n3"
+  emf_slice_preview: "previews/ribcage-female-emf-slice.png"
+  supports_user_pathology_inputs: true
+  sanctuary_custody_only: true
+hero_3d_v2_upgrade:
+  generator_model: "tencent/Hunyuan3D-2.1"
+  archetype_slug: "ribcage_clavicle_female"
+  chirality: "canonical"
+  octree_resolution: 512
+  emf_10d: "dist/ribcage-female-hero-v2-emf.10d"
+  unified_hmc_v2: "dist/ribcage-female-hero-v2.hmc"
+  surface_rgba_sections: 0
